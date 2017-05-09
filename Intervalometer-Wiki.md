@@ -6,10 +6,10 @@ The idea is very simple. According to Uijlenhoet & Stricker, rainfall that is mo
 Work so far has mainly focused on the sensor and the theory. 
 
 _Sensor_  
-The sensor consists of three parts:
+The sensor consists of three parts:  
 1. A piezoelectric element, in this case a 36 mm Kepo FT-35T-2.9AL-888, available for Euro 0.76 at Conrad (https://goo.gl/0TH6fy).
 2. A 3D-printed holder, for which the original SCAD code can be found here: [SCAD Code Intervalometer](https://github.com/nvandegiesen/Intervalometer/blob/master/Piezo_Holder.scad). The resulting STL file, that can be fed directly to most 3D printers, can be found here: [STL File Intervalometer](https://github.com/nvandegiesen/Intervalometer/blob/master/Piezo_Holder.stl).
-3. A cork ring that acoustically isolates the sensor form the surface on which it is to be installed. I used 6.35 mm (1/4") thick cork sheet that is used for flooring, and cut it with a laser cutter. For the laser cutter, 
+3. A cork ring that acoustically isolates the sensor form the surface on which it is to be installed. I used 6.35 mm (1/4") thick cork sheet that is used for flooring, and cut it with a laser cutter. For the laser cutter, I osed the free [RD Laserworks V8.01.18](http://en.rd-acs.com/down.aspx?TypeId=50074&FId=t14:50074:14) software. The design is very simple and can be found here: [Cork Ring](https://github.com/nvandegiesen/Intervalometer/blob/master/cork_cycle.rld). 
 
 _Theory_  
 Most of the theory has been presented at the 2017 EGU General assembly.
