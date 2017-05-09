@@ -1,7 +1,7 @@
 _**Welcome to the Intervalometer Wiki!**_
 
 **Intervalometer**  
-The idea is very simple. According to Uijlenhoet & Stricker, rainfall that is more or less stable can be parameterized through one parameter, Λ. This implies that by measuring the intervals between drops hitting a surface, one should be able to estimate Λ and, thereby, most that is of interest regarding rainfall, including its radar cross section or backscatter. One could also simply measure the arrival rate of drops but the intervals add a bit robustness as it is supposed to follow a Poisson distribution. By simply keeping track of the first, say, four moments of the interval distribution, one can estimate the associated Poisson distribution and derive variables such as the rainfall rate and drop-size distribution.
+The idea is very simple. According to [Uijlenhoet & Stricker](https://doi.org/10.1016/S0022-1694(99)00032-3), rainfall that is more or less stable can be parameterized through one parameter, Λ. This implies that by measuring the intervals between drops hitting a surface, one should be able to estimate Λ and, thereby, most that is of interest regarding rainfall, including its radar cross section or backscatter. One could also simply measure the arrival rate of drops but the intervals add a bit robustness as it is supposed to follow a Poisson distribution. By simply keeping track of the first, say, four moments of the interval distribution, one can estimate the associated Poisson distribution and derive variables such as the rainfall rate and drop-size distribution.
 
 Work so far has mainly focused on the sensor and the theory. 
 
