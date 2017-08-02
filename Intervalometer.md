@@ -13,7 +13,7 @@ The sensor consists of three parts:
 The piezoelectric element is glued into the holder, and this is spray painted to make it all water proof. This is then glued onto the cork ring, which, in turn, is glued on wherever one wants to place the sensor.
 ![sensor|Width 100](https://github.com/nvandegiesen/Intervalometer/blob/master/sensor.jpg)
 
-_Theory_  
+_Theory_    
 Most of the theory has been presented at the 2017 EGU General assembly.
 The abstract can be found here: http://meetingorganizer.copernicus.org/EGU2017/EGU2017-3196.pdf
 The poster includes most of the reasoning and some theoretical results: [EGU Poster](https://github.com/nvandegiesen/Intervalometer/blob/master/Intervalometer.pdf).
