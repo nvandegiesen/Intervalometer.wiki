@@ -26,6 +26,6 @@ The Bill of Materials can be found here: [DropCounter BoM](https://docs.google.c
 
 The electronics were implemented on the prototyping part of an [Adafruit Arduino Data Logging Shield](https://www.adafruit.com/product/1141). This allows for simply writing the measured intervals between drops to a SD-card and also provides access to a real-time clock. Next step is to design PCB that fits directly in the shield.
 
--Code_  
+_Code_  
 The Arduino code used so far does not yet include storage on the SD card.
 
