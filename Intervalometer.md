@@ -18,3 +18,6 @@ Most of the theory has been presented at the 2017 EGU General assembly.
 The abstract can be found here: http://meetingorganizer.copernicus.org/EGU2017/EGU2017-3196.pdf
 The poster includes most of the reasoning and some theoretical results: [EGU Poster](https://github.com/nvandegiesen/Intervalometer/blob/master/Intervalometer.pdf).
 
+_Electronics_
+<iframe width='500' height='300' frameborder='0' scrolling='no' src='https://www.digikey.com/schemeit/embed/dropcounter-jul17-KA0J2MG301U0/'></iframe>
+
