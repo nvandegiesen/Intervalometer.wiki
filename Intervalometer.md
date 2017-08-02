@@ -23,3 +23,9 @@ A first prototype of the electronics was built in July 2017. Basically, the circ
 ![Drop counter scheme](https://github.com/nvandegiesen/Intervalometer/blob/master/DropCounter-JUL17.png)
 
 The Bill of Materials can be found here: [DropCounter BoM](https://docs.google.com/spreadsheets/d/1sfvHQftK0ESCj8k2m9oS3tdpTiwoOWckVbygFhTLQp4/edit?usp=sharing).  
+
+The electronics were implemented on the prototyping part of an [Adafruit Arduino Data Logging Shield](https://www.adafruit.com/product/1141). This allows for simply writing the measured intervals between drops to a SD-card and also provides access to a real-time clock. Next step is to design PCB that fits directly in the shield.
+
+-Code_  
+The Arduino code used so far does not yet include storage on the SD card.
+
