@@ -19,5 +19,6 @@ The abstract can be found here: http://meetingorganizer.copernicus.org/EGU2017/E
 The poster includes most of the reasoning and some theoretical results: [EGU Poster](https://github.com/nvandegiesen/Intervalometer/blob/master/Intervalometer.pdf).
 
 _Electronics_
-<iframe width='500' height='300' frameborder='0' scrolling='no' src='https://www.digikey.com/schemeit/embed/dropcounter-jul17-KA0J2MG301U0/'></iframe>
+A first prototype of the electronics was built in July 2017. Basically, the circuit first amplifies the signal from the piezo and then feeds the signal through a diode to a capacitor, forming a simple peak-detect-and-hold system. The voltage on the capacitor is then read out through an analogue pin of an Arduino UNO. As soon as the Arduino measures a voltage above a certain threshold, it activates two mosfet transistors that then shorten the piezo and the capacitor, making the circuit ready quickly (<5ms) for the next drop. The scheme looks like:
 
+The Bill of Materials can be found here: [DropCounter BoM](https://docs.google.com/spreadsheets/d/1sfvHQftK0ESCj8k2m9oS3tdpTiwoOWckVbygFhTLQp4/edit?usp=sharing).  
