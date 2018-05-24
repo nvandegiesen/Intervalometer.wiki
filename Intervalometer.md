@@ -15,7 +15,7 @@ The piezoelectric element is glued into the holder, and this is coated to make i
 _Theory_    
 Most of the theory has been presented at the 2017 EGU General assembly.
 The abstract can be found here: http://meetingorganizer.copernicus.org/EGU2017/EGU2017-3196.pdf
-The poster includes most of the reasoning and some theoretical results: [EGU Poster](https://github.com/nvandegiesen/Intervalometer/blob/master/Intervalometer.pdf).
+The poster includes most of the early reasoning and some theoretical results: [EGU Poster](https://github.com/nvandegiesen/Intervalometer/blob/master/Intervalometer.pdf). There is a Jupyter notebook as well that can be found here.?????
 
 _Electronics_  
 A first prototype of the electronics was built in July 2017. Basically, the circuit first amplifies the signal from the piezo and then feeds the signal through a diode to a capacitor, forming a simple peak-detect-and-hold system. The voltage on the capacitor is then read out through an analogue pin of an Arduino UNO. As soon as the Arduino measures a voltage above a certain threshold, it activates two mosfet transistors that then shorten the piezo and the capacitor, making the circuit ready quickly (<5ms) for the next drop. The scheme looks like:
