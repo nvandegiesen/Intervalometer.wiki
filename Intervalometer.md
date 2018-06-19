@@ -15,10 +15,16 @@ The piezoelectric element is glued into the holder, and this is coated to make i
 
 
 _Electronics_  
-A first prototype of the electronics was built in July 2017. Basically, the circuit first amplified the signal from the piezo and then fed the signal through a diode to a capacitor, forming a simple peak-detect-and-hold system. The voltage on the capacitor was then read out through an analogue pin of an Arduino UNO. This circuit was greatly simplified through the work of Jan Jaap Pape, who found that during field trials in Myanmar, even this simple circuit picked up too much noise, as described in his report for Utrecht University.
+A first prototype of the electronics was built in July 2017. Basically, the circuit first amplified the signal from the piezo and then fed the signal through a diode to a capacitor, forming a simple peak-detect-and-hold system. The voltage on the capacitor was then read out through an analogue pin of an Arduino UNO. This circuit was greatly simplified through the work of Jan Jaap Pape, who found that during field trials in Myanmar, even this simple circuit picked up too much noise, as described in his reports for Utrecht University:
 
-Instead, Jan Jaap used a very simple "knock detector" circuit as shown below. As soon as the Arduino measures a voltage above a certain threshold, it registers the time and then shortens the piezo, making the circuit ready quickly (<5ms) for the next drop. This produced satisfying results. The scheme looks like:
+* [Report](https://github.com/nvandegiesen/Intervalometer/blob/master/JanJaapPape_Report%20Drop%20Counter.pdf)
+* [Logbook](https://github.com/nvandegiesen/Intervalometer/blob/master/JanJaapPape_Logbook.pdf)
+
+Instead, Jan Jaap used a very simple "knock detector" circuit as shown below. As soon as the Arduino measures a voltage above a certain threshold, it registers the time and then shortens the piezo, making the circuit ready quickly (<5ms) for the next drop. Instead of using a hardware filter, a software bandpass filter was used. This produced satisfying results. The scheme looks like:
+
 ![Drop counter scheme](https://github.com/nvandegiesen/Intervalometer/blob/master/BasicCircuit.png)
+
+Since the first trials in Myanmar, the electronics were developed further to be used for citizen science, especially in the [FloodCitiSense project](https://www.researchgate.net/project/FloodCitiSense-Early-warning-service-for-urban-pluvial-floods-for-and-by-citizens-and-city-authorities). Instead of an Arduino UNO, an [Adafruit Feather](https://www.adafruit.com/product/2772) is used together with a [Real-Time-Clock / SD Card shield](https://www.adafruit.com/product/2922), which uses much less energy (10mA @ 3.3 V). 
 
 The Bill of Materials can be found here: [DropCounter BoM](https://docs.google.com/spreadsheets/d/1sfvHQftK0ESCj8k2m9oS3tdpTiwoOWckVbygFhTLQp4/edit?usp=sharing).  
 
