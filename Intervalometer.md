@@ -31,12 +31,20 @@ Everything is housed on and in an enclosure, for which we chose the [Schneider E
 
 For the citizen science project FloodCitiSense, most of the logger was prepared by [Disdrometrics](http://www.disdro.com/). The final results are shown below. There is also an [instructional video](https://www.youtube.com/watch?v=TmK-tLE0BqY&index=1&list=UU8KkStJCo41s-Rr0TuMYtMw) on how to remove the SD card.
 
+![Inside](https://github.com/nvandegiesen/Intervalometer/blob/master/P6190007.JPG)
+![Outside](https://github.com/nvandegiesen/Intervalometer/blob/master/P6190005.JPG)
 
+The buck/boost was soldered directly onto the output of the solar charger. This buck/boost circuit may not be necessary but the Adafruit solar charger put the solar panel output directly on its output pins. The seems to imply that this may go as high as 6V or a bit more in intense sun light. The buck/boost circuit then guarantees a 3.3V output. The solar panel was connected to the solar charger, which in turn was connected to the LiPo battery (4000mAh). The buck/boost circuit power the Feather through a two pin JST connector. 
+
+The electronics op the drop counter (three resistors and a transistor, plus terminal to attach sensor, see above) can be impemented on the proto-spece of the Feather. To facilitate building a larger number of loggers, a simple PCB was designed that could accommodate the resistors and transistor. The sensor is attached to a screw terminal.
 
 The Bill of Materials can be found here: [DropCounter BoM](https://docs.google.com/spreadsheets/d/1sfvHQftK0ESCj8k2m9oS3tdpTiwoOWckVbygFhTLQp4/edit?usp=sharing).  
 
 _Code_  
 The Adafruit Feather is compatible with Arduinos. The code can be found here at the GitHub depository in two versions. The first version can be used during testing and sends results through the serial conection to the computer, The second code is for standalone use once everything seems to be working fine:
+* [Intervalometer1.ino](https://github.com/nvandegiesen/Intervalometer/blob/master/Intervalometer1.ino): For testing with serial communication 
+* [Intervalometer2.ino](https://github.com/nvandegiesen/Intervalometer/blob/master/Intervalometer2.ino): For stand alone, without serial communication
+
 
 _Theory_    
 Most of the theory has been presented at the 2017 EGU General assembly.
