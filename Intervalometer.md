@@ -10,7 +10,7 @@ The sensor consists of two parts:
 1. A piezoelectric element, in this case a 36 mm Kepo FT-35T-2.9AL-888, available, for example, for Euro 0.76 at [Conrad](https://goo.gl/0TH6fy{:target="_blank"}).
 2. A 3D-printed holder, for which the original SCAD code can be found here: [SCAD Code Intervalometer](https://github.com/nvandegiesen/Intervalometer/blob/master/Piezo_Holder.scad). The resulting STL file, that can be fed directly to most 3D printers, can be found here: [STL File Intervalometer](https://github.com/nvandegiesen/Intervalometer/blob/master/Piezo_Holder.stl). When you click on this link, the design should be rendered within GitHub.  
 The piezoelectric element is glued into the holder, and this is coated to make it all waterproof. A short video on how to construct the sensor can be found here: https://youtu.be/DjLQ7p746hg. This should be the result:
-![sensor|Width 100](https://github.com/nvandegiesen/Intervalometer/blob/master/Sensor.jpg)
+![sensor|Width 10](https://github.com/nvandegiesen/Intervalometer/blob/master/Sensor1.jpg)
 
 
 
@@ -26,13 +26,17 @@ Instead, Jan Jaap used a very simple "knock detector" circuit as shown below. As
 
 Since the first trials in Myanmar, the electronics were developed further to be used for citizen science, especially in the [FloodCitiSense project](https://www.researchgate.net/project/FloodCitiSense-Early-warning-service-for-urban-pluvial-floods-for-and-by-citizens-and-city-authorities). Instead of an Arduino UNO, an [Adafruit Feather](https://www.adafruit.com/product/2772) is used together with a [Real-Time-Clock / SD Card shield](https://www.adafruit.com/product/2922), which uses much less energy (10mA @ 3.3 V). 
 
+An [Adafruit solar charger](https://www.adafruit.com/product/390) together with a [Pololu 3.3V buck/boost](https://www.pololu.com/product/2122) is used with a standard solar pannel and LiPo battery to power the electronics. 
+Everything is housed on and in an enclosure, for which we chose the [Schneider Electric NSYTBS24198](https://www.schneider-electric.com/en/product/NSYTBS24198/abs-box-ip66-ik07-ral7035-int.h225w175d80-ext.h241w194d194-opaque-cover-h20/). 
+
+For the citizen science project FloodCitiSense, most of the logger was prepared by [Disdrometrics](http://www.disdro.com/). The final results are shown below. There is also an [instructional video](https://www.youtube.com/watch?v=TmK-tLE0BqY&index=1&list=UU8KkStJCo41s-Rr0TuMYtMw) on how to remove the SD card.
+
+
+
 The Bill of Materials can be found here: [DropCounter BoM](https://docs.google.com/spreadsheets/d/1sfvHQftK0ESCj8k2m9oS3tdpTiwoOWckVbygFhTLQp4/edit?usp=sharing).  
 
-The electronics were implemented on the prototyping part of an [Adafruit Arduino Data Logging Shield](https://www.adafruit.com/product/1141). This allows for simply writing the measured intervals between drops to a SD-card and also provides access to a real-time clock. Next step is to design PCB that fits directly in the shield.
-
 _Code_  
-The Arduino code is relatively simple and can be found here at the GitHub depository: [DropCounter.ino](https://github.com/nvandegiesen/Intervalometer/blob/master/DropCounter.ino)
-The Arduino code used so far does not yet include storage on the SD card.
+The Adafruit Feather is compatible with Arduinos. The code can be found here at the GitHub depository in two versions. The first version can be used during testing and sends results through the serial conection to the computer, The second code is for standalone use once everything seems to be working fine:
 
 _Theory_    
 Most of the theory has been presented at the 2017 EGU General assembly.
