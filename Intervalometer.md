@@ -49,5 +49,6 @@ The Adafruit Feather is compatible with Arduinos. The code can be found here at 
 _Theory_    
 Most of the theory has been presented at the 2017 EGU General assembly.
 The abstract can be found here: http://meetingorganizer.copernicus.org/EGU2017/EGU2017-3196.pdf
-The poster includes most of the early reasoning and some theoretical results: [EGU Poster](https://github.com/nvandegiesen/Intervalometer/blob/master/Intervalometer.pdf). There is a Jupyter notebook as well that can be found here.?????
+The poster includes most of the early reasoning and some theoretical results: [EGU Poster](https://github.com/nvandegiesen/Intervalometer/blob/master/Intervalometer.pdf). 
 
+There is an interactive [Jupyter notebook](https://notebooks.azure.com/nvandegiesen/libraries/Intervalometer/html/AnalysisDropcounter.ipynb), which is still under development, which explains how the measurements can be related to rainfall rates. It will also contain a simple way to automatically translate the files from the SD-card containing the interval data into rainfall rates.
