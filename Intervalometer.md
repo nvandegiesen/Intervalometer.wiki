@@ -7,7 +7,7 @@ Work so far has mainly focused on the sensor, electronics, and the theory.
 
 _Sensor_  
 The sensor consists of two parts:  
-1. A piezoelectric element, in this case a 36 mm Kepo FT-35T-2.9AL-888, available, for example, for Euro 0.76 at [Conrad](https://goo.gl/0TH6fy{:target="_blank"}).
+1. A piezoelectric element, in this case a 36 mm Kepo FT-35T-2.9AL-888, available, for example, for Euro 0.76 at [Conrad](https://www.conrad.com/p/kepo-ft-35t-29al-888-piezoceramic-element-voltage-30-v-1-pcs-818286}).
 2. A 3D-printed holder, for which the original SCAD code can be found here: [SCAD Code Intervalometer](https://github.com/nvandegiesen/Intervalometer/blob/master/Piezo_Holder.scad). The resulting STL file, that can be fed directly to most 3D printers, can be found here: [STL File Intervalometer](https://github.com/nvandegiesen/Intervalometer/blob/master/Piezo_Holder.stl). When you click on this link, the design should be rendered within GitHub.  
 The piezoelectric element is glued into the holder, and this is coated to make it all waterproof. A short video on how to construct the sensor can be found here: https://youtu.be/DjLQ7p746hg. This should be the result:
 ![sensor|Width 10](https://github.com/nvandegiesen/Intervalometer/blob/master/Sensor1.jpg)
