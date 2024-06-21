@@ -24,7 +24,7 @@ Instead, Jan Jaap used a very simple "knock detector" circuit as shown below. As
 
 ![Drop counter scheme](https://github.com/nvandegiesen/Intervalometer/blob/master/BasicCircuit.png)
 
-Since the first trials in Myanmar, the electronics were developed further to be used for citizen science, especially in the [FloodCitiSense project](https://www.researchgate.net/project/FloodCitiSense-Early-warning-service-for-urban-pluvial-floods-for-and-by-citizens-and-city-authorities). Instead of an Arduino UNO, an [Adafruit Feather](https://www.adafruit.com/product/2772) is used together with a [Real-Time-Clock / SD Card shield](https://www.adafruit.com/product/2922), which uses much less energy (10mA @ 3.3 V). 
+Since the first trials in Myanmar, the electronics were developed further to be used for citizen science, especially in the FloodCitiSense project. Instead of an Arduino UNO, an [Adafruit Feather](https://www.adafruit.com/product/2772) is used together with a [Real-Time-Clock / SD Card shield](https://www.adafruit.com/product/2922), which uses much less energy (10mA @ 3.3 V). 
 
 An [Adafruit solar charger](https://www.adafruit.com/product/390) together with a [Pololu 3.3V buck/boost](https://www.pololu.com/product/2122) is used with a standard solar pannel and LiPo battery to power the electronics. 
 Everything is housed on and in an enclosure, for which we chose the [Schneider Electric NSYTBS24198](https://www.schneider-electric.com/en/product/NSYTBS24198/abs-box-ip66-ik07-ral7035-int.h225w175d80-ext.h241w194d194-opaque-cover-h20/). 
