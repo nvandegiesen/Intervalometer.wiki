@@ -29,7 +29,7 @@ Since the first trials in Myanmar, the electronics were developed further to be 
 An [Adafruit solar charger](https://www.adafruit.com/product/390) together with a [Pololu 3.3V buck/boost](https://www.pololu.com/product/2122) is used with a standard solar pannel and LiPo battery to power the electronics. 
 Everything is housed on and in an enclosure, for which we chose the [Schneider Electric NSYTBS24198](https://www.schneider-electric.com/en/product/NSYTBS24198/abs-box-ip66-ik07-ral7035-int.h225w175d80-ext.h241w194d194-opaque-cover-h20/). 
 
-For the citizen science project FloodCitiSense, the loggers were prepared by [Disdrometrics](http://www.disdro.com/). The final construction is shown in [this video](https://youtu.be/1QWzAvLCGek). The final results are shown below. There is also an [instructional video](https://www.youtube.com/watch?v=TmK-tLE0BqY&index=1&list=UU8KkStJCo41s-Rr0TuMYtMw) on how to remove the SD card.
+For the citizen science project FloodCitiSense, the loggers were prepared by Disdrometrics now [BluChain](https://www.facebook.com/BluChainer/). The final construction is shown in [this video](https://youtu.be/1QWzAvLCGek). The final results are shown below. There is also an [instructional video](https://www.youtube.com/watch?v=TmK-tLE0BqY&index=1&list=UU8KkStJCo41s-Rr0TuMYtMw) on how to remove the SD card.
 
 ![Inside](https://github.com/nvandegiesen/Intervalometer/blob/master/P6190007.JPG)
 ![Outside](https://github.com/nvandegiesen/Intervalometer/blob/master/P6190005.JPG)
