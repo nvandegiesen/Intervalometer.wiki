@@ -41,7 +41,7 @@ The electronics of the drop counter (three resistors, a transistor, and a termin
 The Bill of Materials can be found here: [DropCounter BoM](https://docs.google.com/spreadsheets/d/1sfvHQftK0ESCj8k2m9oS3tdpTiwoOWckVbygFhTLQp4/edit?usp=sharing).  
 
 _Code_  
-The Adafruit Feather is compatible with Arduinos. The code can be found here at the GitHub depository in two versions. The first version can be used during testing and sends results through the serial conection to the computer. The second code is for standalone use once everything seems to be working fine:
+The Adafruit Feather is compatible with Arduinos. The code can be found here at the GitHub depository in two versions. The first version can be used during testing and sends results through the serial connection to the computer. The second code is for standalone use once everything seems to be working fine:
 * [Intervalometer1.ino](https://github.com/nvandegiesen/Intervalometer/blob/master/Intervalometer1.ino): For testing with serial communication 
 * [Intervalometer2.ino](https://github.com/nvandegiesen/Intervalometer/blob/master/Intervalometer2.ino): For stand alone, without serial communication
 
